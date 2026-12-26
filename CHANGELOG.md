@@ -91,14 +91,14 @@ training continues from the last finished epoch instead of epoch 1.
 
 #### Documentation
 
-- [Training reference](docs/reference/training.md): new §10 *Interruption and
+- Training reference: new §10 *Interruption and
   resume* (state contents, atomic write, compatibility rule, equivalence
   caveat) and new failure-mode rows.
-- [Colab guide](docs/reference/colab.md): new *Resuming after a disconnect*
+- Colab guide: new *Resuming after a disconnect*
   walkthrough and troubleshooting rows.
-- Learning track: new [§8.13 *Surviving interruptions*](docs/learn/08-training-this-model.md#813-surviving-interruptions-checkpoints-and-resuming)
+- Learning track: new §8.13 *Surviving interruptions*
   explaining why weights alone are not enough to resume, plus a new
-  check-yourself question; [chapter 13](docs/learn/13-software-engineering-of-this-repo.md)
+  check-yourself question; chapter 13
   covers designing for interruption and fault-injection testing; new glossary
   entries *Resume* and *Atomic write*.
 - README: resume mentioned under *Reproduce*; test-suite time updated.
