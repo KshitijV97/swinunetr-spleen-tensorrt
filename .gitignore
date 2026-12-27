@@ -32,35 +32,3 @@ venv/
 .DS_Store
 .vscode/
 .idea/
-
-# >>> vault-context (private docs live in Obsidian)
-/docs/README.md
-/docs/author-notes/reporting-results.md
-/docs/learn/01-the-medical-problem.md
-/docs/learn/02-images-as-signals.md
-/docs/learn/03-machine-learning-from-zero.md
-/docs/learn/04-neural-network-building-blocks.md
-/docs/learn/05-cnns-and-unet.md
-/docs/learn/06-attention-and-transformers.md
-/docs/learn/07-swin-and-swinunetr.md
-/docs/learn/08-training-this-model.md
-/docs/learn/09-inference-and-evaluation.md
-/docs/learn/10-gpus-and-deployment.md
-/docs/learn/11-the-parity-gate.md
-/docs/learn/12-benchmarking-honestly.md
-/docs/learn/13-software-engineering-of-this-repo.md
-/docs/learn/14-where-to-go-next.md
-/docs/learn/README.md
-/docs/learn/glossary.md
-/docs/overview-for-everyone.md
-/docs/reference/README.md
-/docs/reference/architecture.md
-/docs/reference/benchmarking.md
-/docs/reference/code-and-reproducibility.md
-/docs/reference/colab.md
-/docs/reference/data.md
-/docs/reference/deployment.md
-/docs/reference/free-training-150-epochs.md
-/docs/reference/inference-and-evaluation.md
-/docs/reference/training.md
-# <<< vault-context
